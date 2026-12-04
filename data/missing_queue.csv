@@ -1,1 +1,4 @@
 id,symbol,name,date,status,attempts,last_error,first_seen_utc,last_attempt_utc
+aave,aave,Aave,2026-12-04,queued,1,Failed to fetch https://api.coingecko.com/api/v3/coins/aave/market_chart after 5 attempts.,2026-12-04T02:54:01.290226+00:00,2026-12-04T02:54:01.290226+00:00
+shiba-inu,shib,Shiba Inu,2026-12-04,queued,1,Failed to fetch https://api.coingecko.com/api/v3/coins/shiba-inu/market_chart after 5 attempts.,2026-12-04T02:54:01.290226+00:00,2026-12-04T02:54:01.290226+00:00
+whitebit,wbt,WhiteBIT Coin,2026-12-04,queued,1,Failed to fetch https://api.coingecko.com/api/v3/coins/whitebit/market_chart after 5 attempts.,2026-12-04T02:54:01.290226+00:00,2026-12-04T02:54:01.290226+00:00
