@@ -1,4 +1,1 @@
 id,symbol,name,date,status,attempts,last_error,first_seen_utc,last_attempt_utc
-avalanche-2,avax,Avalanche,2026-12-23,queued,1,Failed to fetch https://api.coingecko.com/api/v3/coins/avalanche-2/market_chart after 5 attempts.,2026-12-23T08:14:39.165576+00:00,2026-12-23T08:14:39.165576+00:00
-polkadot,dot,Polkadot,2026-12-23,queued,1,Failed to fetch https://api.coingecko.com/api/v3/coins/polkadot/market_chart after 5 attempts.,2026-12-23T08:14:39.165576+00:00,2026-12-23T08:14:39.165576+00:00
-usds,usds,USDS,2026-12-23,queued,1,Failed to fetch https://api.coingecko.com/api/v3/coins/usds/market_chart after 5 attempts.,2026-12-23T08:14:39.165576+00:00,2026-12-23T08:14:39.165576+00:00
